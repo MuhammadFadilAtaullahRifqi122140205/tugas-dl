@@ -1,3 +1,8 @@
+##  Anggota  Kelompok
+1. Muhammad Fadil Ataullah Rifqi - 122140205
+2. Muhammad Ihsan Nur Tsaqib - 122140176
+3. Albi R. Suseno - 120140095
+
 ## Metrik Performa Plain34
 
 ![Train loss dll](<Screenshot 2025-09-29 081148.png>)
