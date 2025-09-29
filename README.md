@@ -49,3 +49,7 @@ Pada percobaan val accuracy dengan model Plain34 tanpa residu memiliki val accur
 | Scheduler      | ReduceLROnPlateau (factor 0.5, patience 5, min_lr 1e-7) |
 | Early Stopping | patience 10                                             |
 | Checkpointing  | tiap 5 epoch + best model                               |
+
+## Lampiran
+
+https://colab.research.google.com/drive/1H5G7CKtfHBtm2kpiJRCjADw7mDNirFxG?usp=sharing
